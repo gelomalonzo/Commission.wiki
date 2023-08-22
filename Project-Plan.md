@@ -37,6 +37,8 @@
 3. The website cannot track the paid status of the sales. 
 
 ***
+***
+
 # Version 2.0: Simple Commission System
 ## Overview
 **Version 2.0** shall be based on Version 1.0 but uses CSV files as data storage.

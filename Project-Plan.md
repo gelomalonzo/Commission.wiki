@@ -12,6 +12,8 @@
 ## Pseudocode for Retail Commissions
 1. 
 
+***
+
 # Version 1.0: Online Commission Calculator
 ## Overview
 **Version 1.0** shall be a static website whose main function is to calculate sales commissions of salespersons and team leaders based on the user's uploaded data in CSV format.
@@ -37,7 +39,6 @@
 3. The website cannot track the paid status of the sales. 
 
 ***
-***
 
 # Version 2.0: Simple Commission System
 ## Overview
@@ -61,6 +62,7 @@
 1. The system uses CSV files as storage which might make it vulnerable in terms of security.
 
 ***
+
 # Version 3.0: Sales Commission System
 ## Overview
 **Version 3.0** shall be a sales commission system with its own database.

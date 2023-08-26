@@ -2,13 +2,15 @@
 ## Manual Calculation for Retail Commissions of Salespersons
 1. Filter the MSR table to show only the rows whose completion date falls within the quarter of concern and whose status is "Passed".
 2. Get the first row of the filtered table. Match its Student NRIC with the CW table's Identity Document Number to determine the salesperson from the CW table's Agent Name column and the closed won date from the CW table's Opportunity Closed Date column.
-3. Determine the salesperson's total sales on the month of the closed won date by filtering the CW table to show only the rows corresponding to that salesperson and the month of the closed won date.
-4. Determine the commission percentage based on the salesperson's total sales for that month.
-5. Determine the course module fee based on the module name indicated in the MSR table by looking it up on the course list.
-6. Calculate the salesperson's commission amount for the current "sales" by multiplying the course module fee with the commission percentage.
-7. Go to the next row, then repeat from step 2.
-8. Once all rows have been traversed, get the total commission amount for each salesperson.
-9. Calculate the team leaders' commissions by getting the total sales of all the salespersons under that team leader and multiplying it by the commission percentage based on the commission schema (for team leaders).
+3. Determine the salesperson's closed won sales on the closed won month by filtering the CW table to show only the rows corresponding to that salesperson and the month of the closed won date.
+4. Determine the salesperson's withdrawn sales on the closed won month by checking if the filtered CW table corresponds to a "Withdrawn NON-SOC" MSR. If it does, the CW row's amount is added to the salesperson's withdrawn sales.
+5. Determine the salesperson's total sales by subtracting the withdrawn sales from the closed won sales.
+6. Determine the commission percentage based on the salesperson's total sales for that month.
+7. Determine the course module fee based on the module name indicated in the MSR table by looking it up on the course list.
+8. Calculate the salesperson's commission amount for the current "sales" by multiplying the course module fee with the commission percentage.
+9. Go to the next row, then repeat from step 2.
+10. Once all rows have been traversed, get the total commission amount for each salesperson.
+11. ~Calculate the team leaders' commissions by getting the total sales of all the salespersons under that team leader and multiplying it by the commission percentage based on the commission schema (for team leaders).~
 ## Pseudocode for Retail Commissions of Salespersons
 1. Extract uploaded MSR and CW files into data frames.
 2. Preprocess the data frame columns: set their data types, drop rows with blank required fields, and initialize additional columns.

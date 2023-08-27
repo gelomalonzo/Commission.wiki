@@ -20,7 +20,8 @@
 ## Assumptions and Constraints
 1. The website cannot store data. It will only handle what is fed in its Data Input form.
 2. The website cannot keep track of the previous data it was fed with.
-3. The website cannot track the paid status of the sales. 
+3. The website cannot track the paid status of the sales.
+4. As per Streamlit Cloud's policies and limits, the website becomes inactive when it is not accessed for 7 days. Users will need to reactivate the website when it becomes inactive.
 
 ***
 
@@ -44,6 +45,7 @@
 7. The system shall have a **Schema** page where the user may view and edit the commission schema used for calculating sales commissions.
 ## Assumptions and Constraints
 1. The system uses CSV files as storage which might make it vulnerable in terms of security.
+2. As per Streamlit Cloud's policies and limits, the website becomes inactive when it is not accessed for 7 days. Users will need to reactivate the website when it becomes inactive.
 
 ***
 

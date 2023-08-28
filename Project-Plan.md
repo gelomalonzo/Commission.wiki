@@ -9,14 +9,15 @@
 * The project shall designate the `dev` branch for staging and the `main` branch for production.
 * The project shall have two deployment environments: one for staging and one for production.
 ## Features and Functionalities
-1. The website will have a **Home** page that will serve as the landing page.
-2. The website will provide a **Data Input** form found on the Home page. This will allow users to indicate the necessary details and upload the required files.
-3. The website will be able to **calculate sales commissions** based on the user's data input.
-4. The website will display a **Report** of the calculated sales commissions.
-5. The website will provide **filter options** for its report. The report will be filterable by quarter, by closed won date, by module completion date, by team leader, by salesperson, by type (retail and enterprise), and by paid status.
-6. The website will provide the user the option to **export the report as PDF**.
-7. The website shall have a **Modules** page where the user may view and edit the list of modules and their corresponding module fee.
-8. The website shall have a **Schema** page where the user may view and edit the commission schema used for calculating sales commissions.
+1. The website will have a <u>**Home**</u> page that will serve as the landing page.
+2. The website will provide a <u>**Data Input**</u> form found on the Home page. This will allow users to indicate the necessary details and upload the required files.
+3. The website will be able to <u>**calculate sales commissions**</u> based on the user's data input.
+4. The website will display a <u>**Report**</u> of the calculated sales commissions.
+5. The website will provide <u>**filter options**</u> for its report. The report will be filterable by quarter, by closed won date, by module completion date, by team leader, by salesperson, by type (retail and enterprise), and by paid status.
+6. The website will provide the user the option to <u>**export the report as PDF**.
+7. The website shall have a <u>**View Modules**</u> page where the user may view and edit the list of modules and their corresponding module fee.
+8. The website shall have a <u>**Manage Modules**</u> page where the user may append to, update, and replace the website's modules data.
+9. The website shall have a <u>**View Schemas**</u> page where the user may view and edit the commission schema used for calculating sales commissions.
 ## Assumptions and Constraints
 1. The website cannot store data. It will only handle what is fed in its Data Input form.
 2. The website cannot keep track of the previous data it was fed with.
@@ -36,13 +37,13 @@
 * The project shall designate the `dev` branch for staging and the `main` branch for production.
 * The project shall have two deployment environments: one for staging and one for production.
 ## Features and Functionalities
-1. The system will have a **Dashboard** page that will serve as the landing page which displays the report of the current data it has.
-2. The system will provide a **Data Input** form page where users may upload new data from a CSV file.
-3. The system will be able to **calculate sales commissions** based on the user's data input.
-4. The system will provide **filter options** for its report. The report will be filterable by quarter, by academic year, by closed won date, by module completion date, by team leader, by salesperson, by type (retail and enterprise), and by paid status.
-5. The system will provide the user the option to **export the report as PDF**.
-6. The system shall have a **Modules** page where the user may view and edit the list of modules and their corresponding module fee.
-7. The system shall have a **Schema** page where the user may view and edit the commission schema used for calculating sales commissions.
+1. The system will have a <u>**Dashboard**</u> page that will serve as the landing page which displays the report of the current data it has.
+2. The system will provide a <u>**Data Input**</u> form page where users may upload new data from a CSV file.
+3. The system will be able to <u>**calculate sales commissions**</u> based on the user's data input.
+4. The system will provide <u>**filter options**</u> for its report. The report will be filterable by quarter, by academic year, by closed won date, by module completion date, by team leader, by salesperson, by type (retail and enterprise), and by paid status.
+5. The system will provide the user the option to <u>**export the report as PDF**.
+6. The system shall have a <u>**Modules**</u> page where the user may view and edit the list of modules and their corresponding module fee.
+7. The system shall have a <u>**Schema**</u> page where the user may view and edit the commission schema used for calculating sales commissions.
 ## Assumptions and Constraints
 1. The system uses CSV files as storage which might make it vulnerable in terms of security.
 2. As per Streamlit Cloud's policies and limits, the website becomes inactive when it is not accessed for 7 days. Users will need to reactivate the website when it becomes inactive.

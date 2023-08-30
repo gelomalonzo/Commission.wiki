@@ -9,20 +9,23 @@
 * The project shall designate the `dev` branch for staging and the `main` branch for production.
 * The project shall have two deployment environments: one for staging and one for production.
 ## Features and Functionalities
-1. The website will have a <u>**Home**</u> page that will serve as the landing page.
-2. The website will provide a <u>**Data Input**</u> form found on the Home page. This will allow users to indicate the necessary details and upload the required files.
+1. The website will have a <u>**Home**</u> page that will serve as the landing page. :heavy_check_mark:
+2. The website will provide a <u>**Data Input**</u> form found on the Home page. This will allow users to indicate the necessary details and upload the required files. 
 3. The website will be able to <u>**calculate sales commissions**</u> based on the user's data input.
 4. The website will display a <u>**Report**</u> of the calculated sales commissions.
 5. The website will provide <u>**filter options**</u> for its report. The report will be filterable by quarter, by closed won date, by module completion date, by team leader, by salesperson, by type (retail and enterprise), and by paid status.
-6. The website will provide the user the option to <u>**export the report as PDF**.
-7. The website shall have a <u>**View Modules**</u> page where the user may view and edit the list of modules and their corresponding module fee.
-8. The website shall have a <u>**Manage Modules**</u> page where the user may append to, update, and replace the website's modules data.
-9. The website shall have a <u>**View Schemas**</u> page where the user may view and edit the commission schema used for calculating sales commissions.
+6. The website will provide the user the option to <u>**export the result as CSV**</u>. 
+7. The website will provide the user the option to <u>**export the report as PDF**.
+8. The website shall have a <u>**View Modules**</u> page where the user may view and edit the list of modules. :heavy_check_mark:
+9. The website shall provide the user the option to <u>**export the modules list as CSV**</u> on the View Modules page. :heavy_check_mark:
+10. The website shall have a <u>**Import Modules**</u> page where the user may append to, update, and replace the website's modules data. :heavy_check_mark:
+11. The website shall have a <u>**View Schemas**</u> page where the user may view and edit the commission schema used for calculating sales commissions. :heavy_check_mark:
 ## Assumptions and Constraints
-1. The website cannot store data. It will only handle what is fed in its Data Input form.
-2. The website cannot keep track of the previous data it was fed with.
-3. The website cannot track the paid status of the sales.
-4. As per Streamlit Cloud's policies and limits, the website becomes inactive when it is not accessed for 7 days. Users will need to reactivate the website when it becomes inactive.
+1. The website assumes that the users would not be dealing with data from five (5) fiscal years ago.
+2. The website cannot store data. It will only handle what is fed in its Data Input form.
+3. The website cannot keep track of the previous data it was fed with.
+4. The website cannot track the paid status of the sales.
+5. As per Streamlit Cloud's policies and limits, the website becomes inactive when it is not accessed for 7 days. Users will need to reactivate the website when it becomes inactive.
 
 ***
 
